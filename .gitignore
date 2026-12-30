@@ -1,0 +1,5 @@
+# Nội dung chắt lọc từ sách và bản dựng: có bản quyền, không đưa vào repo công khai
+dist/
+noi-dung/
+*.pdf
+node_modules/

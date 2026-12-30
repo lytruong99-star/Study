@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Y học chu phẫu</title>
+<meta name="claude:search" content="Sổ học y học chu phẫu bằng tiếng Việt cho bác sĩ gây mê hồi sức. Người dùng đọc từng chương ở chế độ đầy đủ hoặc ôn nhanh, che từ khóa để tự nhớ, ôn thẻ nhớ lặp lại ngắt quãng, tra bảng liều và ngưỡng, tìm toàn văn không cần dấu. Trang đầu giống màn hình theo dõi bệnh nhân, các sóng xanh, lam, đỏ hiện tiến độ học. Tên gọi khác: ghi chú gây mê, flashcard gây mê, sách bỏ túi.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Tới nội dung</a>
+<header id="top">
+  <a class="brand" href="#muc-luc">Y học chu phẫu</a>
+  <nav id="nav" aria-label="Chính">
+    <a href="#muc-luc">Mục lục</a>
+    <a href="#the">Thẻ nhớ</a>
+    <a href="#lieu">Tra liều</a>
+    <a href="#tim">Tìm</a>
+    <a href="#them">Thêm</a>
+  </nav>
+  <claude-share></claude-share>
+</header>
+<main id="main" tabindex="-1"><p class="wait" id="wait">Đang tải nội dung…</p></main>
+<aside id="pdf" hidden aria-label="Trang gốc trong PDF">
+  <div class="pbar">
+    <button id="p-prev" aria-label="Trang trước">‹</button>
+    <label>Trang <input id="p-num" type="text" inputmode="numeric" autocomplete="off"></label><span id="p-tot"></span>
+    <button id="p-next" aria-label="Trang sau">›</button>
+    <button id="p-out" aria-label="Thu nhỏ">−</button>
+    <button id="p-in" aria-label="Phóng to">+</button>
+    <button id="p-x">Đóng</button>
+  </div>
+  <div class="pbody">
+    <div id="p-ask">
+      <h2>Mở trang gốc ngay cạnh bản chắt lọc</h2>
+      <p>Chọn tệp PDF của bạn một lần. Từ đó, chạm vào số trang ở bất kỳ mục nào là tới đúng trang.</p>
+      <label class="btn pri">Chọn tệp PDF<input id="p-file" type="file" accept="application/pdf,.pdf"></label>
+      <p class="dim">Tệp được mở ngay trên máy này, không gửi đi đâu.</p>
+    </div>
+    <p id="p-msg" role="status"></p>
+    <canvas id="p-cv" hidden></canvas>
+  </div>
+</aside>
+<div id="toast" role="status"></div>
+<!--data-->
+<script src="js/store.js"></script>
+<script src="js/pdf.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
